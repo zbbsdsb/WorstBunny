@@ -1,0 +1,43 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Ignore node modules (if any)
+node_modules/
+
+# Ignore npm/yarn files
+package-lock.json
+yarn.lock
+
+# Ignore build files
+dist/
+build/
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore audio files (large sample files)
+*.mp3
+*.wav
+*.ogg
+*.flac
+
+# Ignore personal files
+.env
+*.env.local
+*.env.*.local
+
+# Ignore backup files
+*.bak
+*.backup

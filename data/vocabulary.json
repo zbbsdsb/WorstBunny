@@ -1,0 +1,14 @@
+{
+    "rhymingWords": {
+        "amor": ["dolor", "honor", "favor", "color", "labor", "valor"],
+        "vida": ["salida", "llegada", "nada", "prenda", "encuesta", "fiesta"],
+        "fiesta": ["bestia", "cresta", "gesta", "pista", "vista", "lista"],
+        "perreo": ["querer", "merecer", "conocer", "aprender", "entender", "crecer"],
+        "flow": ["show", "glow", "grow", "blow", "throw", "know"],
+        "swag": ["wag", "bag", "tag", "rag", "flag", "drag"],
+        "reggaetón": ["latón", "batón", "gatón", "ratón", "patón", "matón"],
+        "dembow": ["bow", "cow", "how", "now", "pow", "wow"]
+    },
+    "特色词汇": ["perreo", "chulería", "reggaetón", "dembow", "flow", "swag", "trap", "urban", "latino", "caribe"],
+    "主题关键词": ["fiesta", "desamor", "empoderamiento", "vida", "amor", "amistad", "bailando", "música", "ritmo", "país"]
+}

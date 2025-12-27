@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐰 WorstBunny - AI Generated Bad Bunny Style Reggaeton</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐰 WorstBunny</h1>
+            <p>AI generates Bad Bunny style reggaeton music, click to create your Latin hit!</p>
+        </header>
+
+        <main>
+            <!-- 歌词显示区域 -->
+            <div class="lyrics-container">
+                <div id="lyrics" class="lyrics">Click to create your reggaeton hit!</div>
+            </div>
+
+            <!-- 控制面板 -->
+            <div class="controls">
+                <!-- 播放/停止按钮 -->
+                <button id="playBtn" class="play-btn">🎵 Start Creating</button>
+                
+                <!-- 保存按钮组 -->
+                <div class="save-buttons">
+                    <button id="saveLyricsBtn" class="save-btn">💾 Save Lyrics</button>
+                    <button id="saveConfigBtn" class="save-btn">⚙️ Save Config</button>
+                </div>
+                
+                <!-- 参数调节 -->
+                <div class="params">
+                    <!-- BPM控制 -->
+                    <div class="param-group">
+                        <label for="bpm">BPM: <span id="bpmValue">100</span></label>
+                        <input type="range" id="bpm" min="80" max="140" value="100" step="5">
+                    </div>
+                    
+                    <!-- 风格强度控制 -->
+                    <div class="param-group">
+                        <label for="style">Style Intensity: <span id="styleValue">50</span>%</label>
+                        <input type="range" id="style" min="0" max="100" value="50" step="10">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 状态显示 -->
+            <div class="status">
+                <p id="statusText">Ready</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>For learning and entertainment only | Built with Tone.js</p>
+        </footer>
+    </div>
+
+    <!-- 引入Tone.js库 (CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.min.js"></script>
+    <!-- 主应用脚本 -->
+    <script src="script.js"></script>
+</body>
+</html>

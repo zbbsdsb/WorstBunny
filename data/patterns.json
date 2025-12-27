@@ -1,0 +1,10 @@
+[
+    ["kick", "", "", "", "kick", "", "clap", ""],
+    ["kick", "", "", "", "kick", "", "snare", ""],
+    ["kick", "", "hihat", "", "kick", "", "clap", "hihat"],
+    ["kick", "hihat", "", "hihat", "kick", "hihat", "snare", "hihat"],
+    ["kick", "", "", "hihat", "kick", "", "clap", "hihat"],
+    ["kick", "hihat", "clap", "hihat", "kick", "hihat", "snare", "hihat"],
+    ["kick", "", "", "", "kick", "clap", "", "snare"],
+    ["kick", "hihat", "", "", "kick", "hihat", "clap", "hihat"]
+]
